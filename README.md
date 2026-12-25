@@ -6,8 +6,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/tariq190106-maker/numpy_tutorial_by_tariq_ahmed?utm_source=readme&utm_medium=badge)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/tariq190106-maker/Numpy_tutorial_by_Tariq_Ahmed)
-
+[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-Explore%20Documentation-blue?logo=readthedocs)](https://deepwiki.com/tariq190106-maker/Numpy_tutorial_by_Tariq_Ahmed)
 > A practical, example-driven guide to NumPy, from your first array to rotational physics.
 
 ## About
